@@ -1,0 +1,6 @@
+{
+  "name": "SamPro Scratch Academy",
+  "description": "Independent educational coding academy teaching block-based computational thinking and Scratch-inspired programming to 12-year-olds offline in Arabic, French, and English. Designed by Salim El Mokhtar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
